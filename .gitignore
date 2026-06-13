@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# ML models
+ml/models/*.pkl
+ml/models/*.joblib
+
+# FastF1 cache
+cache/
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
